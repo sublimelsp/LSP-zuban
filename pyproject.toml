@@ -41,3 +41,7 @@ ignore = [
 
 [tool.zuban]
 python_version = "3.8"
+mypy_path = [
+  "$STUBS_DIR/sublime-lsp",
+  "$STUBS_DIR/sublime-plugin",
+]
